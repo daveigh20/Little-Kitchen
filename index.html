@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Little Kitchen</title>
+  <link rel="icon" href="images/favicon.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html">
+      <span class="logo">Logo<img src="images/logo.png" alt="" onerror="this.remove()"></span>
+      Little Kitchen
+    </a>
+  </header>
+  <main>
+    <h1>What are we making?</h1>
+    <div class="tools">
+      <input id="search" type="search" placeholder="Search recipes or ingredients" aria-label="Search recipes or ingredients">
+      <button id="favs" class="pill" aria-pressed="false">Favourites only</button>
+    </div>
+    <ul id="list" class="grid"></ul>
+    <p id="empty" hidden></p>
+  </main>
+  <script src="recipes.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
