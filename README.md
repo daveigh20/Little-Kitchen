@@ -13,7 +13,7 @@ A simple, mobile-friendly recipe website built with HTML, CSS and JavaScript.
 ## Features
 - Home page listing every recipe
 - Search by recipe name or ingredient
-- A page for each recipe with a tick-off ingredient list
+- A page for each recipe with a tick-off ingredient list and cooking steps
 - Favourites, saved in your browser, with a "Favourites only" filter
 
 ## Files
@@ -35,6 +35,3 @@ Add these to `images/` (names are case-sensitive):
 ## Add a recipe
 Copy a recipe block in `recipes.js`, give it a new `id`, and edit the details.
 Add a photo named `images/<id>.jpg`.
-
-## Not included yet
-Cooking steps.
