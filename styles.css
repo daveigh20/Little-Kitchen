@@ -297,3 +297,7 @@ article .photo {
   outline-color: var(--accent);
   outline-offset: 2px;
 }
+
+.steps li {
+  margin-bottom: 12px;
+}
